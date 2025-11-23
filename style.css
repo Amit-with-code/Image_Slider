@@ -1,0 +1,61 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    
+}
+section{
+    width: 100vw;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.btn{
+    width: 2vw;
+    height: 60vh ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(207, 227, 227);
+}
+.btn:hover{
+    background-color: rgb(193, 212, 212);;
+    cursor: pointer;
+}
+.container{
+    width: 45vw;
+    height: 60vh;
+    border: 2px solid rgb(207, 227, 227);
+    overflow: hidden;
+    display: flex;
+    object-fit: cover;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+.slides{
+    width: 100%;
+    height: 100%;  
+}
+#carousel-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* make sure image covers the container */
+    transition: opacity 1.5s ease-in-out; /* smooth fade on opacity */
+    opacity: 1;
+}
+
+    
+
+
+
+
